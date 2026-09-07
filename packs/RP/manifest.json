@@ -1,0 +1,26 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "",
+        "name": "Copy Paste Blocks V 1.1.0",
+        "uuid": "66c6e9a8-3093-462a-9c36-dbb052165822",
+        "pack_scope": "world",
+        "version": [1, 1, 0],
+        "min_engine_version": [1, 20, 0]
+    },
+    "modules": [
+        {
+            "type": "resources",
+            "uuid": "a91100e4-5520-4229-a120-481f5aba06ce",
+            "version": [1, 1, 0]
+        }
+    ],
+      "dependencies": [
+       
+        {
+            "uuid": "38711389-c803-4ec2-91d6-74d447c5e7e2",
+            "version": [1,1,0]
+        }
+    ]
+    
+}

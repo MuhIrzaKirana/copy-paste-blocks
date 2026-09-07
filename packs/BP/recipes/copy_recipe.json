@@ -1,0 +1,32 @@
+{
+  "format_version": "1.20.30",
+  "minecraft:recipe_shaped": {
+    "description": {
+    "identifier": "cp:copy_paste_tool"
+    },
+    
+    "tags": [ "crafting_table" ],
+
+    "pattern": [
+      "Y",
+      "YXY",
+      "X"
+    ],
+    "key": {
+      "X": {
+        "item": "minecraft:stick"
+      },
+      "Y":{
+        "item": "minecraft:cobblestone"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:stick"
+      }],
+    "result": {
+      "item": "cp:copy_paste_tool",
+      "count": 1
+    }
+  }
+}

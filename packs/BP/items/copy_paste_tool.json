@@ -1,0 +1,20 @@
+{
+  "format_version": "1.20.30",
+  "minecraft:item": {
+    "description": {
+      "identifier": "cp:copy_paste_tool",
+      "category": ""
+    },
+    "components": {
+      "minecraft:hand_equipped": true,
+      "minecraft:max_stack_size": 1,
+      "minecraft:icon": {
+        "texture": "cp:copy_paste_tool"
+      },
+      "minecraft:display_name": {
+        "value": "Copy"
+      },
+      "minecraft:hand_equipped": true
+    }
+  }
+}

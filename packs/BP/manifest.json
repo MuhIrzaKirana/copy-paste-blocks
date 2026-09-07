@@ -1,0 +1,37 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "",
+        "name": "Copy Paste Blocks V 1.1.0",
+        "uuid": "38711389-c803-4ec2-91d6-74d447c5e7e2",
+        "version": [1, 1, 0],
+        "min_engine_version": [1, 20, 0]
+    },
+    "modules": [
+        {
+            "type": "data",
+            "uuid": "696fec75-ccf2-4784-aeec-ab72a1bca819",
+            "version": [1, 1, 0]
+        },
+        {
+            "type": "script",
+            "uuid": "006b3e42-2989-47b9-a7b8-95aedfe9b156",
+            "version": [1, 1, 0],
+            "entry": "scripts/main.js"
+        }
+    ],
+    "dependencies": [
+        {
+            "module_name": "@minecraft/server",
+            "version": "2.7.0"
+        },
+        {
+            "uuid": "66c6e9a8-3093-462a-9c36-dbb052165822",
+            "version": [1,1,0]
+        }
+    ],
+    "metadata": {
+        "authors": ["Zvine"],
+        "product_type": "addon"
+        }
+}

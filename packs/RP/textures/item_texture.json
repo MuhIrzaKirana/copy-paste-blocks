@@ -1,0 +1,8 @@
+{
+  "resource_pack_name": "Copy Paste Block",
+  "texture_data": {
+    "cp:copy_paste_tool": {
+      "textures": "textures/items/copy_paste_tool"
+    }
+  }
+}
