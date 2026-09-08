@@ -8,7 +8,7 @@ export function copyStructure(player: Player, blockLocation: Vector3) {
   try{
     structure.delete(player.id);
     structure.create(player.id, player.dimension, blockLocation, blockLocation);
-    cooldown.set(player.id, 10);
+    cooldown.set(player.id, 5);
     player.playSound("random.click");
     screenDisplay.copySuccess(player);
   } catch (error) {

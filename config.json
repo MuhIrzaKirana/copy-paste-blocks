@@ -1,6 +1,6 @@
 {
 	"author": "Zvine",
-	"name": "Copy Paste Blocks V 1.0.1",
+	"name": "Copy Paste Blocks V 1.1.0",
 	"packs": {
 		"behaviorPack": "./packs/BP",
 		"resourcePack": "./packs/RP"
@@ -58,7 +58,14 @@
 								"preserveModules": true
 							}
 						}
+					},
+					{
+						"filter": "js_obfuscator"
+					},{
+						"filter": "mcaddon"
 					}
+					
+					
 			
 				]
 			}

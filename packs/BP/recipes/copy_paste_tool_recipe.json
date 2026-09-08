@@ -8,9 +8,9 @@
     "tags": [ "crafting_table" ],
 
     "pattern": [
-      "Y",
+      " Y ",
       "YXY",
-      "X"
+      " X "
     ],
     "key": {
       "X": {
